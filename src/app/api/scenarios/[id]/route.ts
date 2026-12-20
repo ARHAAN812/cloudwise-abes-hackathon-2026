@@ -1,0 +1,4 @@
+import { NextResponse } from "next/server";
+import { ensureTable } from "@/lib/db";
+export async function GET(_req:Request,{params}:{params:Promise<{id:string}>}){try{const {id}=await params;const db=await ensureTable();const rows=await db`SELECT id,name,workload,result,created_at FROM scenarios WHERE id=${id}`;if(!rows.length)return NextResponse.json({error:"Scenario not found"},{status:404});return NextResponse.json(rows[0]);}catch{return NextResponse.json({error:"Database unavailable"},{status:503});}}
+export async function DELETE(_req:Request,{params}:{params:Promise<{id:string}>}){try{const {id}=await params;const db=await ensureTable();const rows=await db`DELETE FROM scenarios WHERE id=${id} RETURNING id`;return rows.length?NextResponse.json({deleted:true}):NextResponse.json({error:"Scenario not found"},{status:404});}catch{return NextResponse.json({error:"Database unavailable"},{status:503});}}
