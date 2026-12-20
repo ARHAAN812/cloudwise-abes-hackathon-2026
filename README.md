@@ -4,6 +4,7 @@
 - **Name:** MOHAMMAD ARHAAN
 - **College:** ABES Engineering College, Ghaziabad
 - **Roll number:** 2500321530114
+- **Section:** AIML-B
 - **Problem chosen:** Problem 2 — CloudWise
 - **Summary:** Compare cloud service models, monthly costs, and elastic scaling for a workload.
 
@@ -79,9 +80,11 @@ Variables in `.env.example`: `DATABASE_URL`, `ROLL_NO`, `PROBLEM_NUMBER=2`, `NEX
 
 # 7. Important links
 
-- Live demo: `https://<your-vercel-project>.vercel.app`
-- Health: `https://<your-vercel-project>.vercel.app/health`
-- GitHub repo: `https://github.com/<your-github-username>/cloudwise-abes-hackathon-2026`
+- Live demo: https://you-are-an-autonomous-senior-full-arhaan.vercel.app
+- Health: https://you-are-an-autonomous-senior-full-arhaan.vercel.app/health
+- GitHub repo: https://github.com/ARHAAN812/cloudwise-abes-hackathon-2026
+- Architecture diagram: [docs/architecture.svg](docs/architecture.svg)
+- Evaluator test login: Not applicable; the app has no login or account system.
 - Demo video: `<add demo video URL>`
 
 # 8. Declaration
