@@ -54,7 +54,8 @@ At 800 concurrent users, Vercel can distribute stateless Next.js requests across
 2. Create a free Neon Postgres project and copy its pooled connection string.
 3. Copy `.env.example` to `.env.local`; fill `DATABASE_URL`, `ROLL_NO`, `PROBLEM_NUMBER`, and `NEXT_PUBLIC_APP_URL`.
 4. Run `npm install`, then `npm run dev`; open `http://localhost:3000`.
-5. Run `npm run build` for a production build. The scenarios table is created automatically on first scenario API use.
+5. Run `npm run seed` once to insert the sample College ERP scenario. The scenarios table is created automatically on first scenario API use.
+6. Run `npm run build` for a production build.
 
 Variables in `.env.example`: `DATABASE_URL`, `ROLL_NO`, `PROBLEM_NUMBER=2`, `NEXT_PUBLIC_APP_URL`.
 
