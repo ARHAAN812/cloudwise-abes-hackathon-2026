@@ -1,4 +1,4 @@
-import { CONFIG, instancesNeeded, hourlyRps } from "@/config/cloudwise";
+import { CONFIG, instancesNeeded, hourlyRps } from "../config/cloudwise";
 export type Workload = { users:number; traffic:number[]; storageGb:number; transferGb:number; osControl:boolean; campusData:boolean };
 export function estimate(w:Workload) {
  const traffic=hourlyRps(w.traffic), peak=Math.max(...traffic), storage=w.storageGb*CONFIG.rates.storagePerGb, transfer=w.transferGb*CONFIG.rates.transferPerGb;
